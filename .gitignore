@@ -1,0 +1,32 @@
+# Python & Virtual Environment
+backend/.venv/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Node & React Build Artifacts
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# Cached Pretrained Weights, Dataset Samples & SQLite DB (auto-downloaded on startup)
+cache/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.db
+*.sqlite3
+
+# Environment & Secrets
+.env
+.env.local
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
